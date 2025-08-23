@@ -2,7 +2,7 @@
 - It requires some cooldown toggling, and saving vanish for chain pulls, or big pulls during cds
 
 ## Logs	 
-#### Patch 11.3
+#### Patch 11.2
 
 |![ArA](https://imgur.com/Ixu94fi.png) ![Dawn](https://imgur.com/bKGQqGO.png) |
 |:--:| 
