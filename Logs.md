@@ -4,13 +4,13 @@
 ## Logs	 
 #### Patch 11.3
 
-|![ArA](https://imgur.com/Ixu94fi) ![Dawn](https://imgur.com/bKGQqGO) |
+|![ArA](https://imgur.com/Ixu94fi.png) ![Dawn](https://imgur.com/bKGQqGO.png) |
 |:--:| 
 | *ArA  &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; DAWN* |
-|![Eco](https://imgur.com/undefined) ![Flood](https://imgur.com/6rhdHeH) | 
+|![Eco](https://imgur.com/undefined) ![Flood](https://imgur.com/6rhdHeH.png) | 
 | *Eco  &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; Flood* |
-|![Gambit](https://imgur.com/6V7KAth) ![HoA](https://imgur.com/nkKRsfZ) | 
+|![Gambit](https://imgur.com/6V7KAth.png) ![HoA](https://imgur.com/nkKRsfZ.png) | 
 | *Gambit  &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; HoA* |
-|![Prio](https://imgur.com/ert5mi6) ![Street](https://imgur.com/5mivSt6) | 
+|![Prio](https://imgur.com/ert5mi6.png) ![Street](https://i.imgur.com/5mivSt6.png) | 
 | *Prio  &ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp; Street* |
 
